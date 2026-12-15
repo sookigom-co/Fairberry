@@ -135,6 +135,7 @@ Full details: [pairing.md](../../BBQ10/Bluetooth/docs/pairing.md) and [keymap.md
 | Part | License |
 |---|---|
 | Original Fairberry (everything outside the `Bluetooth/` folders) | CC BY-NC-SA 4.0 — root [`LICENSE`](../../LICENSE) |
-| `KiCad/Bluetooth/` · `Documentation/Bluetooth/` · `Images/Bluetooth/` | CC BY-NC-SA 4.0 — root [`LICENSE`](../../LICENSE) |
+| `KiCad/Bluetooth/` (rev10 board design: KiCad project, Gerbers, BOM, CPL) | **CERN-OHL-P v2** — [`KiCad/Bluetooth/LICENSE`](../../KiCad/Bluetooth/LICENSE). The same licence is printed on the board silkscreen |
+| `Documentation/Bluetooth/` · `Images/Bluetooth/` | CC BY-NC-SA 4.0 — root [`LICENSE`](../../LICENSE) |
 | Seeed XIAO footprint (`KiCad/Bluetooth/library/bbq10ble.pretty/XIAO-nRF52840-SMD.kicad_mod`) | CC BY-SA 4.0 (Seeed Open Parts Library) — `KiCad/Bluetooth/library/LICENSE-CC-BY-SA-4.0-Seeed-OPL.txt` |
 | `BBQ10/Bluetooth/` (ZMK firmware configuration) | **MIT** — `BBQ10/Bluetooth/LICENSE`, `BBQ10/Bluetooth/NOTICE` |

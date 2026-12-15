@@ -27,6 +27,7 @@ Overview of the whole Bluetooth version: [Documentation/Bluetooth/](../../Docume
 | `fp-lib-table` · `sym-lib-table` | Project library tables (point to `library/`) |
 | `library/bbq10ble.kicad_sym` | Project symbols |
 | `library/bbq10ble.pretty/` | Project footprints |
+| `LICENSE` | CERN-OHL-P v2 — licence of this board design |
 | `library/LICENSE-CC-BY-SA-4.0-Seeed-OPL.txt` | License of the Seeed XIAO footprint |
 | `gerber/BBQ10_BLE_Mainboard-gerber.zip` | Gerber + drill files for JLCPCB |
 | `cpl/BBQ10_BLE_Mainboard-BOM.csv` | BOM for JLCPCB assembly |
@@ -110,6 +111,10 @@ flowchart LR
 
 ## License
 
-See [License](../../Documentation/Bluetooth/README.md#9-license) in the overview.
+This board design is licensed under the **CERN Open Hardware Licence Version 2 - Permissive**
+(CERN-OHL-P v2, [`LICENSE`](LICENSE)), as printed on the board silkscreen. It was designed from scratch
+and does not reuse Fairberry circuits, so the repository's root CC BY-NC-SA 4.0 licence does not apply
+to this folder. See also [License](../../Documentation/Bluetooth/README.md#9-license) in the overview.
+
 The Seeed XIAO footprint in `library/bbq10ble.pretty/XIAO-nRF52840-SMD.kicad_mod` is based on Seeed's
 Open Parts Library and stays under CC BY-SA 4.0 (`library/LICENSE-CC-BY-SA-4.0-Seeed-OPL.txt`).

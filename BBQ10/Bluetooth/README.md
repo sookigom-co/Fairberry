@@ -107,7 +107,8 @@ and backlight pins and are disabled by the shield. `uart0` (D6, D7) is already d
 
 ## License boundary
 
-This folder is MIT licensed, separate from the CC BY-NC-SA 4.0 license of the rest of the repository.
+This folder is MIT licensed, separate from the CC BY-NC-SA 4.0 license of the original Fairberry files
+and the CERN-OHL-P v2 license of the Bluetooth board design (`KiCad/Bluetooth/`).
 No Fairberry code or circuit is used in this firmware. The only things taken from Fairberry are facts
 about third-party hardware — which Q10 matrix position is which key — and a description of the
 user-facing behaviour of its firmware. These were reimplemented with stock ZMK behaviours.
