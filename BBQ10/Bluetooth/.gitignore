@@ -1,7 +1,0 @@
-.west/
-build/
-bootloader/
-modules/
-zmk/
-/zephyr/*
-!/zephyr/module.yml

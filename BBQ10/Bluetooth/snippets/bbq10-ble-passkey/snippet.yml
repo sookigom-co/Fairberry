@@ -1,3 +1,0 @@
-name: bbq10-ble-passkey
-append:
-  EXTRA_CONF_FILE: bbq10-ble-passkey.conf
